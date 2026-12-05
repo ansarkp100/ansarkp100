@@ -61,7 +61,7 @@ I'm a passionate **Full Stack Developer** from Kerala, India, interested in buil
 
 **Location:** Kerala, India
 
-**Portfolio:** [Personal Portfolio](https://ansarkp100.github.io/)
+**Portfolio:** [Personal Portfolio](https://ansarkp10.github.io/)
 
 **Project Hub:** [AK ProjectHub](https://akprojecthub.github.io/)
 
@@ -314,16 +314,10 @@ Online shopping platform.
 
 <!-- Replace the links below with your actual social media profiles -->
 
-<a href="https://x.com/YOUR_X_USERNAME">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
-</a>
-<a href="https://instagram.com/YOUR_INSTAGRAM_USERNAME">
+<a href="https://instagram.com/aklyte">
   <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
 </a>
-<a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME">
-  <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
-</a>
-<a href="https://www.youtube.com/@YOUR_YOUTUBE_USERNAME">
+<a href="https://www.youtube.com/@aklyte">
   <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
 </a>
 
