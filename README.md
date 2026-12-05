@@ -1,37 +1,37 @@
- 
+
 <div align="center">
 
 <!-- ===================== HEADER BANNER ===================== -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:059669,100:10B981&height=220&section=header&text=K%20ANSAR&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Python%20%7C%20Django%20%7C%20MERN&descSize=17&descAlignY=60&animation=fadeIn">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:059669,100:10B981&height=220&section=header&text=K%20ANSAR&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Python%20%7C%20Django%20%7C%20MERN&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Green Header">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:059669,100:10B981&height=220&section=header&text=K%20ANSAR&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Python%20%7C%20Django%20%7C%20MERN%20%7C%20Flutter&descSize=16&descAlignY=60&animation=fadeIn">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:059669,100:10B981&height=220&section=header&text=K%20ANSAR&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Python%20%7C%20Django%20%7C%20MERN%20%7C%20Flutter&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Green Header">
 </picture>
 
 # Hey there, I'm K ANSAR
 
-### Full Stack Developer | Python & Django | MERN Stack
+### Full Stack Developer | Python & Django | MERN Stack | Flutter
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer;Python+%7C+Django+%7C+MERN+Stack;Building+Modern+Web+Applications;Always+Learning+New+Technologies" alt="Typing SVG">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=700&lines=Full+Stack+Web+Developer;Python+%7C+Django+%7C+MERN+Stack;Flutter+%7C+Dart+Mobile+Development;Building+Modern+Applications;Always+Learning+New+Technologies" alt="Typing SVG">
 
-<p>
-  <a href="https://github.com/ansarkp100">
-    <img src="https://img.shields.io/github/followers/ansarkp100?label=Followers&style=for-the-badge&color=10B981&labelColor=064E3B" alt="Followers">
-  </a>
-  <a href="https://github.com/ansarkp100?tab=repositories">
-    <img src="https://img.shields.io/github/stars/ansarkp100?label=Stars&style=for-the-badge&color=10B981&labelColor=064E3B" alt="Stars">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=ansarkp100&label=Profile%20Views&color=10B981&style=for-the-badge" alt="Profile Views">
-</p>
+<br>
 
-<p>
-  <a href="https://github.com/ansarkp100?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20My%20Repositories-059669?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories">
-  </a>
-  <a href="https://akprojecthub.github.io/">
-    <img src="https://img.shields.io/badge/My%20Projects-064E3B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Projects">
-  </a>
-</p>
+<a href="https://github.com/ansarkp100">
+  <img src="https://img.shields.io/github/followers/ansarkp100?label=Followers&style=for-the-badge&color=10B981&labelColor=064E3B" alt="Followers">
+</a>
+<a href="https://github.com/ansarkp100?tab=repositories">
+  <img src="https://img.shields.io/github/stars/ansarkp100?label=Stars&style=for-the-badge&color=10B981&labelColor=064E3B" alt="Stars">
+</a>
+<img src="https://komarev.com/ghpvc/?username=ansarkp100&label=Profile%20Views&color=10B981&style=for-the-badge" alt="Profile Views">
+
+<br><br>
+
+<a href="https://github.com/ansarkp100?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore%20My%20Repositories-059669?style=for-the-badge&logo=github&logoColor=white" alt="Repositories">
+</a>
+<a href="https://akprojecthub.github.io/">
+  <img src="https://img.shields.io/badge/My%20Projects-064E3B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Projects">
+</a>
 
 </div>
 
@@ -47,10 +47,11 @@
 
 ### Hello! I'm K ANSAR
 
-I'm a passionate **Full Stack Developer** from Kerala, India, interested in building modern, scalable and user-friendly web applications.
+I'm a passionate **Full Stack Developer** from Kerala, India, interested in building modern, scalable and user-friendly applications.
 
 - Currently focused on Full Stack Development.
 - Experienced with Python, Django and MERN Stack.
+- Developing mobile applications using Flutter and Dart.
 - Interested in REST API development and database management.
 - Exploring new technologies and improving my development skills.
 - Enjoy building practical projects and solving real-world problems.
@@ -66,9 +67,10 @@ I'm a passionate **Full Stack Developer** from Kerala, India, interested in buil
 **Project Hub:** [AK ProjectHub](https://akprojecthub.github.io/)
 
 </td>
+
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/ansarkp100.png" width="220" alt="K ANSAR GitHub Profile Picture" style="border-radius:50%;">
+<img src="https://github.com/ansarkp100.png" width="220" alt="K ANSAR GitHub Profile Picture">
 
 **K ANSAR**
 
@@ -88,11 +90,15 @@ I'm a passionate **Full Stack Developer** from Kerala, India, interested in buil
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css" alt="Programming Languages">
+<img src="https://skillicons.dev/icons?i=python,java,javascript,dart,html,css" alt="Programming Languages">
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,flutter" alt="Frontend Technologies">
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap" alt="Frontend Technologies">
+
+### Mobile App Development
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio" alt="Flutter and Dart">
 
 ### Backend Development
 
@@ -104,13 +110,13 @@ I'm a passionate **Full Stack Developer** from Kerala, India, interested in buil
 
 ### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker,linux" alt="Tools">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,docker,linux" alt="Tools and Platforms">
 
 </div>
 
 ---
 
-<!-- ===================== WHAT I WORK WITH ===================== -->
+<!-- ===================== DEVELOPMENT EXPERTISE ===================== -->
 
 <h2 align="center">Development Expertise</h2>
 
@@ -120,6 +126,7 @@ I'm a passionate **Full Stack Developer** from Kerala, India, interested in buil
 |:---:|:---|
 | Frontend | React.js, Next.js, HTML, CSS, JavaScript |
 | Backend | Python, Django, FastAPI, Node.js, Express.js |
+| Mobile Development | Flutter, Dart |
 | Database | MongoDB, MySQL, PostgreSQL, Redis |
 | API Development | REST APIs, Django REST Framework |
 | Authentication | JWT, OAuth, Role-Based Access |
@@ -153,6 +160,7 @@ Student Performance Prediction Platform.
 **Technologies:** Python, Django, Scikit-learn
 
 </td>
+
 <td width="50%" valign="top">
 
 ### AKDrive
@@ -183,6 +191,7 @@ Full Stack online food ordering application.
 **Technologies:** MongoDB, Express, React, Node.js
 
 </td>
+
 <td width="50%" valign="top">
 
 ### TaskFlow Pro
@@ -212,6 +221,7 @@ Secure online voting application.
 **Technologies:** Python, Django, MySQL
 
 </td>
+
 <td width="50%" valign="top">
 
 ### E-Commerce Website
@@ -228,6 +238,8 @@ Online shopping platform.
 </td>
 </tr>
 </table>
+
+<br>
 
 <a href="https://github.com/ansarkp100?tab=repositories">
   <img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-059669?style=for-the-badge&logo=github&logoColor=white" alt="Explore All Repositories">
@@ -250,6 +262,8 @@ Online shopping platform.
 
 </div>
 
+---
+
 <h2 align="center">Most Used Languages</h2>
 
 <div align="center">
@@ -260,6 +274,8 @@ Online shopping platform.
 </picture>
 
 </div>
+
+---
 
 <h2 align="center">Contribution Statistics</h2>
 
@@ -272,6 +288,8 @@ Online shopping platform.
 
 </div>
 
+---
+
 <h2 align="center">Contribution Momentum</h2>
 
 <div align="center">
@@ -282,6 +300,8 @@ Online shopping platform.
 </picture>
 
 </div>
+
+---
 
 <h2 align="center">Coding Activity Rhythm</h2>
 
@@ -312,19 +332,37 @@ Online shopping platform.
   <img src="https://img.shields.io/badge/Email-Contact-10B981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 
-<!-- Replace the links below with your actual social media profiles -->
+<br><br>
 
 <a href="https://instagram.com/aklyte">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
 </a>
-<a href="https://www.youtube.com/@aklyte">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+
+<a href="https://www.youtube.com/aklyte">
+  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
 </a>
 
 <br><br>
 
-<a href="https://ansarkp100.github.io/">
+<a href="https://ansarkp10.github.io/">
   <img src="https://img.shields.io/badge/Personal%20Portfolio-Visit-059669?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
 </a>
 <a href="https://akprojecthub.github.io/">
-  <img src="https://img.shields.io/badge/AK%20ProjectHub-Explore
+  <img src="https://img.shields.io/badge/AK%20ProjectHub-Explore-064E3B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AK ProjectHub">
+</a>
+
+</div>
+
+---
+
+<!-- ===================== FOOTER ===================== -->
+
+<div align="center">
+
+### Thanks for visiting my profile!
+
+**Let's connect, collaborate and build something amazing together.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:059669,100:10B981&height=120&section=footer" width="100%" alt="Green Footer">
+
+</div>
